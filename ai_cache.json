@@ -870,5 +870,13 @@
       "Outils"
     ],
     "description_fr": "Corrige le défaut du capteur de proximité du Logitech MX Keys pour gérer le rétroéclairage sous Windows."
-  }
+  },
+  "meta_1502068863": {
+    "tags": [
+      "Outils"
+    ],
+    "description_fr": "Client Windows natif et léger pour gérer les SMS et RCS du téléphone dans de petites fenêtres."
+  },
+  "post_488438064": "<p>La version 0.1.1 de rcstalk introduit l'enregistrement des connexions et déconnexions dans un fichier session.log situé dans %APPDATA%\\RCSTalk sans inclure de données sensibles, ajoute une option --no-taskbar pour le mode démonstration et intègre le fichier de licence de la bibliothèque gmessages-proto dans les sources. Concernant la gestion de l'affichage, lorsque l'option de masquage de la barre des tâches est active, la réduction de la fenêtre principale la dissimule désormais complètement jusqu'à sa réouverture depuis l'icône de la zone de notification. Enfin, cette mise à jour résout un dysfonctionnement où ce masquage était ignoré au démarrage de l'application, tout en rétablissant une barre de titre normale dotée de l'ensemble de ses boutons lorsque cette option est activée.</p>",
+  "post_487951413": "<p>Cette première version publique de RCSTalk introduit un client Windows natif et portable pour la gestion des SMS et RCS via le protocole Google Messages pour le Web, caractérisé par une faible consommation mémoire et une interface inspirée de Google Talk. Elle intègre l'appairage via un compte Google, la synchronisation des contacts téléphoniques, la gestion des conversations au sein de la fenêtre principale ou de fenêtres individuelles détachables et épinglables, ainsi que la prise en charge de l'envoi de fichiers et d'images par collage ou pièce jointe. La version propose également la recherche de messages, des indicateurs de saisie, des alertes de notification avec réponse rapide, une présence dans la zone de notification système, la prise en charge des thèmes clair, sombre et système, ainsi qu'une interface traduite en français, anglais et espagnol pour Windows 10 et 11.</p>"
 }
