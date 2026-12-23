@@ -889,5 +889,13 @@
   "post_490209734": "<p>La mise à jour v0.1.7 de rcstalk intègre désormais les codes à usage unique directement au bas de la bulle de message en grands caractères avec un bouton de copie temporaire, et permet de copier d'un simple clic les adresses e-mail ainsi que les numéros de téléphone présents dans les messages—ces derniers étant copiés sans espaces, points ni tirets—tout en affichant une confirmation sous la conversation pendant deux secondes.</p>",
   "post_490172817": "<p>La mise à jour v0.1.6 de rcstalk permet d'ouvrir une conversation dans une fenêtre séparée ou maintenue au premier plan depuis le menu contextuel ou l'en-tête de discussion. Ces fenêtres conservent désormais leur position ainsi que leurs dimensions et se rouvrent automatiquement au lancement suivant si elles étaient actives. La fenêtre principale et les fenêtres de conversation peuvent être épinglées au premier plan via un bouton dédié, les paramètres ou le menu de la barre de titre. Enfin, un bouton de copie rapide a été ajouté sous le message et dans la notification lors de la réception de codes de vérification ou d'authentification à usage unique.</p>",
   "post_491018374": "<p>La version v0.1.18 apporte des modifications limitées exclusivement au mode démo, sans aucun impact sur l'utilisation quotidienne de l'application. Ce mode inclut désormais davantage de contenus d'exemple, tels qu'un code à usage unique et des coordonnées à copier, tandis que l'argument <code>--video DOSSIER</code> permet désormais d'enregistrer les vues utilisées pour la vidéo de présentation.</p>",
-  "post_490278320": "<p>La mise à jour v0.1.10 de rcstalk corrige une anomalie où une conversation ouverte dans une fenêtre distincte continuait de s'y ouvrir pendant dix minutes après sa fermeture. Désormais, la conversation et son éventuel brouillon réintègrent directement la fenêtre principale, tandis que les conversations épinglées continuent de s'ouvrir dans une fenêtre dédiée conformément au comportement prévu.</p>"
+  "post_490278320": "<p>La mise à jour v0.1.10 de rcstalk corrige une anomalie où une conversation ouverte dans une fenêtre distincte continuait de s'y ouvrir pendant dix minutes après sa fermeture. Désormais, la conversation et son éventuel brouillon réintègrent directement la fenêtre principale, tandis que les conversations épinglées continuent de s'ouvrir dans une fenêtre dédiée conformément au comportement prévu.</p>",
+  "post_494668213": "<p>La version 1.0.3 modifie l'affichage cartographique en retirant le cadre autour de Paris et de la petite couronne et en positionnant les territoires d'outre-mer à l'écart de la métropole, tout en assurant le contrôle automatique de la liste déjà enregistrée dès la mise à jour de l'extension.</p>",
+  "meta_1507612364": {
+    "tags": [
+      "Outils",
+      "Données"
+    ],
+    "description_fr": "Ajoute des colonnes triables IMDb et Metacritic pour vos fichiers de films dans l'Explorateur Windows."
+  }
 }
