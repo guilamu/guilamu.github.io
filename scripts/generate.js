@@ -225,12 +225,23 @@ Rédige un unique paragraphe HTML (<p>...</p>) en français décrivant factuelle
 
 // --- HTML GENERATORS ---
 
+// File attached to the release: <repo>.zip, else another zip, else an installer.
+// Without any file, the release page, where GitHub offers the source code.
+function downloadUrl(repo, release) {
+  if (!release) return null;
+  const assets = release.assets || [];
+  const asset = assets.find(a => a.name === `${repo.name}.zip`)
+    || assets.find(a => /\.zip$/i.test(a.name))
+    || assets.find(a => /\.(exe|msi)$/i.test(a.name));
+  return asset ? asset.browser_download_url : release.html_url;
+}
+
 function buildCard(repo, release, aiMeta) {
   const version = release ? release.tag_name : null;
   const tags = (aiMeta?.tags && Array.isArray(aiMeta.tags)) ? aiMeta.tags : ['Outils'];
   // data-tags is a JSON array string for JS filtering
   const dataTagsAttr = JSON.stringify(tags);
-  const releaseUrl = release ? `https://github.com/${USERNAME}/${repo.name}/releases/download/${release.tag_name}/${repo.name}.zip` : null;
+  const releaseUrl = downloadUrl(repo, release);
 
   return `
   <div class="card" data-tags='${dataTagsAttr}'>
@@ -286,7 +297,7 @@ async function main() {
               version: release.tag_name,
               date: release.published_at,
               content: postContent,
-              releaseUrl: `https://github.com/${USERNAME}/${repo.name}/releases/download/${release.tag_name}/${repo.name}.zip`
+              releaseUrl: downloadUrl(repo, release)
             });
           }
         } catch (err) {
@@ -295,7 +306,7 @@ async function main() {
       }
 
       const latestRelease = releases.length > 0 ? releases[0] : null;
-      const latestReleaseUrl = latestRelease ? `https://github.com/${USERNAME}/${repo.name}/releases/download/${latestRelease.tag_name}/${repo.name}.zip` : null;
+      const latestReleaseUrl = downloadUrl(repo, latestRelease);
 
       if (blogPosts.length > 0) {
         const blogHtml = generateBlogPage(repo, blogPosts, aiMeta, latestReleaseUrl);
