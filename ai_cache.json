@@ -897,5 +897,15 @@
       "Données"
     ],
     "description_fr": "Ajoute des colonnes triables IMDb et Metacritic pour vos fichiers de films dans l'Explorateur Windows."
-  }
+  },
+  "meta_1508733133": {
+    "tags": [
+      "Wordpress",
+      "Données",
+      "Outils"
+    ],
+    "description_fr": "Extension WordPress affichant la carte et les coordonnées des sections départementales SNUDI-FO synchronisées via OGAC."
+  },
+  "post_492892447": "<p>La version 0.1.20 de rcstalk introduit la possibilité de copier les codes à usage unique directement depuis la liste des conversations : lorsqu'un code est détecté dans le dernier message reçu, un bouton apparaît en bout de ligne pour l'afficher, permettant d'un seul clic de le copier et de marquer le message comme lu, ce bouton disparaissant automatiquement après 30 minutes.</p>",
+  "post_490973220": "<p>La version 0.1.17 corrige un problème d'affichage sous Windows où le bas des cercles d'état apparaissait tronqué lors de l'utilisation de la mise à l'échelle de l'écran (notamment à 125 %), en ajoutant une légère marge aux icônes afin qu'elles conservent leur forme ronde.</p>"
 }
